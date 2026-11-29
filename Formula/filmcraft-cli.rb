@@ -5,9 +5,9 @@
 class FilmcraftCli < Formula
   desc "Open-source, nonlinear video editor written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/filmcraft"
-  url "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-cli-0.20.1-macos-universal.zip"
-  version "0.20.1"
-  sha256 "1651d9defb54f853cbd69016428bb9f72a7bf26d56e4755b8e2a79535fd0ac82"
+  url "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-cli-0.21.0-macos-universal.zip"
+  version "0.21.0"
+  sha256 "edabb29c2e2ff310e34fde6507283d2f56bda784231ac487719c2f755bfe0085"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos

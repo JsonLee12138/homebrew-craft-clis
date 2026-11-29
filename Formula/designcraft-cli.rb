@@ -5,9 +5,9 @@
 class DesigncraftCli < Formula
   desc "Page and layout design editor written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/designcraft"
-  url "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-cli-0.21.1-macos-universal.zip"
-  version "0.21.1"
-  sha256 "8148a42e293ba9a83351568ad938410b8868495952679648f7018ad5cd245cf3"
+  url "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-cli-0.22.0-macos-universal.zip"
+  version "0.22.0"
+  sha256 "f960151bfabac87b6aa413a7ebe92722127db3c9ce2d02b2b6353627ef0e5680"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos

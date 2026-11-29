@@ -5,9 +5,9 @@
 class CadcraftCli < Formula
   desc "Computer-aided design and drafting"
   homepage "https://github.com/storytold/cadcraft"
-  url "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-cli-0.20.1-macos-universal.zip"
-  version "0.20.1"
-  sha256 "2754055a4f318d028fb9cc7aac0a98987d21c2b5c20f079ca2feb1469f28fb3b"
+  url "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-cli-0.21.0-macos-universal.zip"
+  version "0.21.0"
+  sha256 "18419d96cc384c04c1939c35e3e73fd1958f195440a36d67004469122ff4b202"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
