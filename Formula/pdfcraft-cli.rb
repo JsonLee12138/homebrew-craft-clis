@@ -5,9 +5,9 @@
 class PdfcraftCli < Formula
   desc "PDF reader and editor written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/pdfcraft"
-  url "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-cli-0.22.0-macos-universal.zip"
-  version "0.22.0"
-  sha256 "d9b8a88070895e6d5ccf3cc53d1de353622b60bd8af993e1c3959b4be1caf0da"
+  url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-cli-0.23.0-macos-universal.zip"
+  version "0.23.0"
+  sha256 "1e520297cd49dd7f050ffda7ce013ee8627bdc849ab34f6d3447524b0772e33e"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos

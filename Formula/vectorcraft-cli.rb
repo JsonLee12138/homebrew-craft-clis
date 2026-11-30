@@ -5,9 +5,9 @@
 class VectorcraftCli < Formula
   desc "Vector art tool written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/vectorcraft"
-  url "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-cli-0.24.1-macos-universal.zip"
-  version "0.24.1"
-  sha256 "7f0c8261e5c831d9681e48272f9ba73bf8702dbf6ceb84f98177c7c007faddf2"
+  url "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-cli-0.25.0-macos-universal.zip"
+  version "0.25.0"
+  sha256 "2863744a56d188fc1fc13967497051ef74441cbe66e93ceb1aff31e1afa8da6b"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos

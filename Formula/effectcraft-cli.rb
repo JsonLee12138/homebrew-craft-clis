@@ -5,9 +5,9 @@
 class EffectcraftCli < Formula
   desc "Motion graphics and compositing tool written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/effectcraft"
-  url "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-cli-0.25.1-macos-universal.zip"
-  version "0.25.1"
-  sha256 "f498e407a82f6ba08067160025301e64723706efc45c963c495a0f7fed78c8ff"
+  url "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip"
+  version "0.26.0"
+  sha256 "07bab56824ada3801cefee396beb901b275196fcbe9da80dc967744dc1703a90"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
