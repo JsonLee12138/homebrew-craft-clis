@@ -67,7 +67,7 @@ brew upgrade wordcraft-cli
 | [`soundcraft-cli`](Formula/soundcraft-cli.rb) | `0.21.0` | Digital audio workstation (DAW) in pure Rust | `brew install JsonLee12138/craft-clis/soundcraft-cli` |
 | [`texturecraft-cli`](Formula/texturecraft-cli.rb) | `0.6.1` | Open-source, 3D texture painting workflow written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/texturecraft-cli` |
 | [`vectorcraft-cli`](Formula/vectorcraft-cli.rb) | `0.25.2` | Vector art tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/vectorcraft-cli` |
-| [`wordcraft-cli`](Formula/wordcraft-cli.rb) | `0.19.1` | Word processor in pure Rust | `brew install JsonLee12138/craft-clis/wordcraft-cli` |
+| [`wordcraft-cli`](Formula/wordcraft-cli.rb) | `0.20.1` | Word processor in pure Rust | `brew install JsonLee12138/craft-clis/wordcraft-cli` |
 
 <!-- FORMULAE-TABLE:END -->
 

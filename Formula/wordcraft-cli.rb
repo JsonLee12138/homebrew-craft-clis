@@ -5,9 +5,9 @@
 class WordcraftCli < Formula
   desc "Word processor in pure Rust"
   homepage "https://getartcraft.com/apps/wordcraft"
-  url "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-cli-0.19.1-macos-universal.zip"
-  version "0.19.1"
-  sha256 "f008db7e1dd3f81a4f9ba65d34358ed4da8e30ebf9191258bef3f7be2cc32c53"
+  url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-cli-0.20.1-macos-universal.zip"
+  version "0.20.1"
+  sha256 "939bcb44ba1530862e772e3733d99973206078add13b363b9db0d4f7c9d02f6d"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
