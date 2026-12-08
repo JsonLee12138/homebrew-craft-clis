@@ -5,9 +5,9 @@
 class TexturecraftCli < Formula
   desc "Open-source, 3D texture painting workflow written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/texturecraft"
-  url "https://github.com/storytold/texturecraft/releases/download/v0.7.0/texturecraft-cli-0.7.0-macos-universal.zip"
-  version "0.7.0"
-  sha256 "1e923af11d4741e41be72c1b28bf44e3a3f273e4857a4e6e08e96035cb96ca37"
+  url "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-cli-0.7.2-macos-universal.zip"
+  version "0.7.2"
+  sha256 "c838e1437bb0a0d6ff9b8842afe08d6fcdf8f99787654e4b9fd4a9761a637a6c"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos

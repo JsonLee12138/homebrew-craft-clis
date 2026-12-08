@@ -61,12 +61,12 @@ brew upgrade wordcraft-cli
 | [`filmcraft-cli`](Formula/filmcraft-cli.rb) | `0.21.1` | Open-source, nonlinear video editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/filmcraft-cli` |
 | [`gridcraft-cli`](Formula/gridcraft-cli.rb) | `0.20.0` | Spreadsheet in pure Rust | `brew install JsonLee12138/craft-clis/gridcraft-cli` |
 | [`lightcraft-cli`](Formula/lightcraft-cli.rb) | `0.22.0` | Non-destructive photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/lightcraft-cli` |
-| [`materialcraft-cli`](Formula/materialcraft-cli.rb) | `0.4.1` | Open-source, node-based material designer written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/materialcraft-cli` |
+| [`materialcraft-cli`](Formula/materialcraft-cli.rb) | `0.5.0` | Open-source, node-based material designer written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/materialcraft-cli` |
 | [`pdfcraft-cli`](Formula/pdfcraft-cli.rb) | `0.23.2` | PDF reader and editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/pdfcraft-cli` |
-| [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.24.2` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |
+| [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.24.3` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |
 | [`soundcraft-cli`](Formula/soundcraft-cli.rb) | `0.21.0` | Digital audio workstation (DAW) in pure Rust | `brew install JsonLee12138/craft-clis/soundcraft-cli` |
-| [`texturecraft-cli`](Formula/texturecraft-cli.rb) | `0.7.0` | Open-source, 3D texture painting workflow written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/texturecraft-cli` |
-| [`vectorcraft-cli`](Formula/vectorcraft-cli.rb) | `0.25.2` | Vector art tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/vectorcraft-cli` |
+| [`texturecraft-cli`](Formula/texturecraft-cli.rb) | `0.7.2` | Open-source, 3D texture painting workflow written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/texturecraft-cli` |
+| [`vectorcraft-cli`](Formula/vectorcraft-cli.rb) | `0.25.3` | Vector art tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/vectorcraft-cli` |
 | [`wordcraft-cli`](Formula/wordcraft-cli.rb) | `0.20.2` | Word processor in pure Rust | `brew install JsonLee12138/craft-clis/wordcraft-cli` |
 
 <!-- FORMULAE-TABLE:END -->

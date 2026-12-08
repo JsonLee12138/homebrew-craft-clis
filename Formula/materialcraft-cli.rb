@@ -5,9 +5,9 @@
 class MaterialcraftCli < Formula
   desc "Open-source, node-based material designer written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/materialcraft"
-  url "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-cli-0.4.1-macos-universal.zip"
-  version "0.4.1"
-  sha256 "bcf0e87191dfca39ba14c8110823b21ed5bc5078ad7ae8e4cff380d83fec6edc"
+  url "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-cli-0.5.0-macos-universal.zip"
+  version "0.5.0"
+  sha256 "8eb943f46ea2b32de7a54a8579f54fce3b4257cb09fc3c99fb34d786a9b75d0c"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
