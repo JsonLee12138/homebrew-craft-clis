@@ -5,9 +5,9 @@
 class CraftAnythingCli < Formula
   desc "Understand how any software works, and craft your own"
   homepage "https://github.com/storytold/craft-anything"
-  url "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-cli-0.6.1-macos-universal.zip"
-  version "0.6.1"
-  sha256 "ddbae05f52a5526e149f656b0b44cf73a60ad9ec0a33d718f330bf231b988c2f"
+  url "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-cli-0.7.0-macos-universal.zip"
+  version "0.7.0"
+  sha256 "e1d3e13ac019096f48650b08870e8b35d2cfc5db829a83b5fbfaefa47a48f2eb"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
