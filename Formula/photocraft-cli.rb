@@ -5,9 +5,9 @@
 class PhotocraftCli < Formula
   desc "Photo editor written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/photocraft"
-  url "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-cli-0.24.4-macos-universal.zip"
-  version "0.24.4"
-  sha256 "1d9096c43edf85e2b039dc4fefa22ebe38e2e82eab4e9713f7ea1e2d4b7e7751"
+  url "https://github.com/storytold/photocraft/releases/download/v0.24.5/photocraft-cli-0.24.5-macos-universal.zip"
+  version "0.24.5"
+  sha256 "4ebfc73fd60bdfdb44bc685a1f25625ff419ef4879da621a2c5ba802eae2ea9b"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
