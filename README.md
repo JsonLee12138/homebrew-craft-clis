@@ -57,7 +57,7 @@ brew upgrade wordcraft-cli
 | [`deckcraft-cli`](Formula/deckcraft-cli.rb) | `0.20.0` | Presentations and slide shows | `brew install JsonLee12138/craft-clis/deckcraft-cli` |
 | [`designcraft-cli`](Formula/designcraft-cli.rb) | `0.22.0` | Page and layout design editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/designcraft-cli` |
 | [`effectcraft-cli`](Formula/effectcraft-cli.rb) | `0.26.0` | Motion graphics and compositing tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/effectcraft-cli` |
-| [`figcraft-cli`](Formula/figcraft-cli.rb) | `0.20.0` | Interface design and prototyping | `brew install JsonLee12138/craft-clis/figcraft-cli` |
+| [`figcraft-cli`](Formula/figcraft-cli.rb) | `0.21.0` | Interface design and prototyping | `brew install JsonLee12138/craft-clis/figcraft-cli` |
 | [`filmcraft-cli`](Formula/filmcraft-cli.rb) | `0.21.1` | Open-source, nonlinear video editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/filmcraft-cli` |
 | [`gridcraft-cli`](Formula/gridcraft-cli.rb) | `0.20.0` | Spreadsheet in pure Rust | `brew install JsonLee12138/craft-clis/gridcraft-cli` |
 | [`lightcraft-cli`](Formula/lightcraft-cli.rb) | `0.23.0` | Non-destructive photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/lightcraft-cli` |
@@ -66,7 +66,7 @@ brew upgrade wordcraft-cli
 | [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.24.6` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |
 | [`soundcraft-cli`](Formula/soundcraft-cli.rb) | `0.21.0` | Digital audio workstation (DAW) in pure Rust | `brew install JsonLee12138/craft-clis/soundcraft-cli` |
 | [`texturecraft-cli`](Formula/texturecraft-cli.rb) | `0.7.3` | Open-source, 3D texture painting workflow written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/texturecraft-cli` |
-| [`vectorcraft-cli`](Formula/vectorcraft-cli.rb) | `0.25.3` | Vector art tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/vectorcraft-cli` |
+| [`vectorcraft-cli`](Formula/vectorcraft-cli.rb) | `0.26.0` | Vector art tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/vectorcraft-cli` |
 | [`wordcraft-cli`](Formula/wordcraft-cli.rb) | `0.21.0` | Word processor in pure Rust | `brew install JsonLee12138/craft-clis/wordcraft-cli` |
 
 <!-- FORMULAE-TABLE:END -->
