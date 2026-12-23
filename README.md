@@ -65,6 +65,7 @@ brew upgrade wordcraft-cli
 | [`pdfcraft-cli`](Formula/pdfcraft-cli.rb) | `0.23.2` | PDF reader and editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/pdfcraft-cli` |
 | [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.24.6` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |
 | [`soundcraft-cli`](Formula/soundcraft-cli.rb) | `0.21.0` | Digital audio workstation (DAW) in pure Rust | `brew install JsonLee12138/craft-clis/soundcraft-cli` |
+| [`stencilcraft-cli`](Formula/stencilcraft-cli.rb) | `0.1.0` | Cutting prep tool | `brew install JsonLee12138/craft-clis/stencilcraft-cli` |
 | [`texturecraft-cli`](Formula/texturecraft-cli.rb) | `0.7.4` | Open-source, 3D texture painting workflow written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/texturecraft-cli` |
 | [`vectorcraft-cli`](Formula/vectorcraft-cli.rb) | `0.27.0` | Vector art tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/vectorcraft-cli` |
 | [`wordcraft-cli`](Formula/wordcraft-cli.rb) | `0.21.0` | Word processor in pure Rust | `brew install JsonLee12138/craft-clis/wordcraft-cli` |
