@@ -5,9 +5,9 @@
 class StencilcraftCli < Formula
   desc "Cutting prep tool"
   homepage "https://github.com/storytold/stencilcraft"
-  url "https://github.com/storytold/stencilcraft/releases/download/v0.1.0/stencilcraft-cli-0.1.0-macos-universal.zip"
-  version "0.1.0"
-  sha256 "c82667a4a2cc1efcb999ac21583ad9a24fea40a59d169fee831c090967aeacc0"
+  url "https://github.com/storytold/stencilcraft/releases/download/v0.1.1/stencilcraft-cli-0.1.1-macos-universal.zip"
+  version "0.1.1"
+  sha256 "a14ce496a6374bcc2db0db20c4096b5a20ca4cd2073ddce24dffbd32ec438674"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
