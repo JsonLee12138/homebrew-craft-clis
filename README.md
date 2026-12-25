@@ -60,7 +60,7 @@ brew upgrade wordcraft-cli
 | [`figcraft-cli`](Formula/figcraft-cli.rb) | `0.21.0` | Interface design and prototyping | `brew install JsonLee12138/craft-clis/figcraft-cli` |
 | [`filmcraft-cli`](Formula/filmcraft-cli.rb) | `0.21.1` | Open-source, nonlinear video editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/filmcraft-cli` |
 | [`gridcraft-cli`](Formula/gridcraft-cli.rb) | `0.20.0` | Spreadsheet in pure Rust | `brew install JsonLee12138/craft-clis/gridcraft-cli` |
-| [`lightcraft-cli`](Formula/lightcraft-cli.rb) | `0.23.0` | Non-destructive photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/lightcraft-cli` |
+| [`lightcraft-cli`](Formula/lightcraft-cli.rb) | `0.24.0` | Non-destructive photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/lightcraft-cli` |
 | [`materialcraft-cli`](Formula/materialcraft-cli.rb) | `0.5.0` | Open-source, node-based material designer written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/materialcraft-cli` |
 | [`pdfcraft-cli`](Formula/pdfcraft-cli.rb) | `0.23.2` | PDF reader and editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/pdfcraft-cli` |
 | [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.24.6` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |

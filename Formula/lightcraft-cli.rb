@@ -5,9 +5,9 @@
 class LightcraftCli < Formula
   desc "Non-destructive photo editor written from scratch in pure Rust"
   homepage "https://getartcraft.com/apps/lightcraft"
-  url "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-cli-0.23.0-macos-universal.zip"
-  version "0.23.0"
-  sha256 "bfbc70891314a1f6486d23c1e2f0264d3b6b294cd0531041be4097fadc76b0ba"
+  url "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-cli-0.24.0-macos-universal.zip"
+  version "0.24.0"
+  sha256 "86146f61052007796b433d8e8e06a5de44379bbfa70c9699af7afe283fcfad53"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
