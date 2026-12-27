@@ -5,9 +5,9 @@
 class DeckcraftCli < Formula
   desc "Presentations and slide shows"
   homepage "https://getartcraft.com/apps/slidecraft"
-  url "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip"
-  version "0.20.0"
-  sha256 "bf4bbf5e44cc6f764c6ef8b6c1aad1479e7ea10871177b0aee752aeeec567dc0"
+  url "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-cli-0.21.0-macos-universal.zip"
+  version "0.21.0"
+  sha256 "a757ee8e2c6abbe29ceff53d4b2945511dd8a2bb27c3772d4602fab63fb082a3"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
