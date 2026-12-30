@@ -51,7 +51,7 @@ brew upgrade wordcraft-cli
 
 | CLI | Version | Description | Install Command |
 | --- | --- | --- | --- |
-| [`anicraft-cli`](Formula/anicraft-cli.rb) | `0.3.0` | 2D animation editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/anicraft-cli` |
+| [`anicraft-cli`](Formula/anicraft-cli.rb) | `0.4.0` | 2D animation editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/anicraft-cli` |
 | [`cadcraft-cli`](Formula/cadcraft-cli.rb) | `0.22.1` | Computer-aided design and drafting | `brew install JsonLee12138/craft-clis/cadcraft-cli` |
 | [`craft-anything-cli`](Formula/craft-anything-cli.rb) | `0.7.0` | Understand how any software works, and craft your own | `brew install JsonLee12138/craft-clis/craft-anything-cli` |
 | [`deckcraft-cli`](Formula/deckcraft-cli.rb) | `0.21.0` | Presentations and slide shows | `brew install JsonLee12138/craft-clis/deckcraft-cli` |
@@ -63,7 +63,7 @@ brew upgrade wordcraft-cli
 | [`lightcraft-cli`](Formula/lightcraft-cli.rb) | `0.24.0` | Non-destructive photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/lightcraft-cli` |
 | [`materialcraft-cli`](Formula/materialcraft-cli.rb) | `0.5.0` | Open-source, node-based material designer written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/materialcraft-cli` |
 | [`pdfcraft-cli`](Formula/pdfcraft-cli.rb) | `0.23.2` | PDF reader and editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/pdfcraft-cli` |
-| [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.24.6` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |
+| [`photocraft-cli`](Formula/photocraft-cli.rb) | `0.25.0` | Photo editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/photocraft-cli` |
 | [`soundcraft-cli`](Formula/soundcraft-cli.rb) | `0.21.0` | Digital audio workstation (DAW) in pure Rust | `brew install JsonLee12138/craft-clis/soundcraft-cli` |
 | [`stencilcraft-cli`](Formula/stencilcraft-cli.rb) | `0.1.1` | Cutting prep tool | `brew install JsonLee12138/craft-clis/stencilcraft-cli` |
 | [`texturecraft-cli`](Formula/texturecraft-cli.rb) | `0.7.4` | Open-source, 3D texture painting workflow written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/texturecraft-cli` |

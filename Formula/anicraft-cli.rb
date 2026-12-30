@@ -5,9 +5,9 @@
 class AnicraftCli < Formula
   desc "2D animation editor written from scratch in pure Rust"
   homepage "https://github.com/storytold/anicraft"
-  url "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-cli-0.3.0-macos-universal.zip"
-  version "0.3.0"
-  sha256 "98cad0029ea455448c737bcefa0abac257dd8728fb25147d349a2af52e688607"
+  url "https://github.com/storytold/anicraft/releases/download/v0.4.0/anicraft-cli-0.4.0-macos-universal.zip"
+  version "0.4.0"
+  sha256 "b1fa0c2f0d36906f1b70db19fd8fe485987c9fdd4cfdbb2848cec9a5cfeaa8f9"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
