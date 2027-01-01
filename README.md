@@ -53,7 +53,7 @@ brew upgrade wordcraft-cli
 | --- | --- | --- | --- |
 | [`anicraft-cli`](Formula/anicraft-cli.rb) | `0.4.0` | 2D animation editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/anicraft-cli` |
 | [`cadcraft-cli`](Formula/cadcraft-cli.rb) | `0.22.1` | Computer-aided design and drafting | `brew install JsonLee12138/craft-clis/cadcraft-cli` |
-| [`craft-anything-cli`](Formula/craft-anything-cli.rb) | `0.7.0` | Understand how any software works, and craft your own | `brew install JsonLee12138/craft-clis/craft-anything-cli` |
+| [`craft-anything-cli`](Formula/craft-anything-cli.rb) | `0.8.0` | Understand how any software works, and craft your own | `brew install JsonLee12138/craft-clis/craft-anything-cli` |
 | [`deckcraft-cli`](Formula/deckcraft-cli.rb) | `0.21.0` | Presentations and slide shows | `brew install JsonLee12138/craft-clis/deckcraft-cli` |
 | [`designcraft-cli`](Formula/designcraft-cli.rb) | `0.23.0` | Page and layout design editor written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/designcraft-cli` |
 | [`effectcraft-cli`](Formula/effectcraft-cli.rb) | `0.27.0` | Motion graphics and compositing tool written from scratch in pure Rust | `brew install JsonLee12138/craft-clis/effectcraft-cli` |
